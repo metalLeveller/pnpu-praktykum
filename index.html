@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Головна | Студія програмування «Перший комміт»</title>
+  <meta name="description" content="Курси програмування мовою Python для учнів 7-9 класів у Кременчуці та онлайн.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+  <a class="skip" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap site-header__row">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="" width="44" height="44">
+        <span class="brand__text"><span class="brand__name">Перший комміт</span><span class="brand__tag">студія програмування для школярів</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Розділи сайту">
+        <ul>
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="about.html">Про компанію</a></li>
+          <li><a href="plan.html">Бізнес-план</a></li>
+          <li><a href="services.html">Послуги</a></li>
+          <li><a href="products.html">Продукція</a></li>
+          <li><a href="presentation.html">Презентація</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="authors.html">Автори</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Увімкнути темну тему">☾ Темна</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="kicker">Кременчук і онлайн · учні 7-9 класів</p>
+          <h1>Перша програма, яка справді працює. І друга, написана вже без підказки.</h1>
+          <p class="lead">Ми вчимо школярів програмувати мовою Python на власних маленьких проєктах.
+             Якщо учень помиляється, він отримує не готову відповідь, а підказку рівно такого розміру, щоб зробити наступний крок самому.</p>
+          <p class="actions">
+            <a class="btn btn--primary" href="services.html">Обрати курс</a>
+            <a class="btn" href="#try">Спробувати задачу зараз</a>
+          </p>
+        </div>
+        <pre class="terminal" aria-label="Приклад першої програми учня"><code><span class="c"># перший комміт учня 7 класу</span>
+<span class="k">name</span> = input(<span class="s">"Як тебе звати? "</span>)
+<span class="k">for</span> i <span class="k">in</span> range(<span class="n">3</span>):
+    print(<span class="s">"Привіт,"</span>, name)
+
+<span class="o">&gt;&gt;&gt; Як тебе звати? Соломія
+Привіт, Соломія
+Привіт, Соломія
+Привіт, Соломія</span></code></pre>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <h2>Як побудовано навчання</h2>
+      <ol class="steps">
+        <li><h3>Маленький крок</h3><p>Кожне заняття закінчується програмою, яку можна запустити і показати вдома.</p></li>
+        <li><h3>Підказка замість відповіді</h3><p>Онлайн-тренажер дає три рівні підказок: питання, напрям, приклад. Готового розв'язку в ньому немає.</p></li>
+        <li><h3>Власний проєкт</h3><p>Наприкінці кожного модуля учень збирає гру, бота чи калькулятор і захищає його перед групою.</p></li>
+        <li><h3>Зворотний зв'язок батькам</h3><p>Раз на місяць батьки отримують короткий звіт: що вже виходить, над чим працюємо далі.</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap section" id="try">
+      <h2>Спробуйте задачу, як наш учень</h2>
+      <p>Що надрукує ця програма? Оберіть відповідь. Якщо помилитеся, отримаєте підказку, а не розв'язок.</p>
+      <div class="quiz" data-quiz>
+        <pre class="terminal terminal--light"><code>total = 0
+for i in range(1, 5):
+    total = total + i
+print(total)</code></pre>
+        <div class="quiz__side">
+          <div class="quiz__options" role="group" aria-label="Варіанти відповіді">
+            <button type="button" class="btn" data-answer="15">15</button>
+            <button type="button" class="btn" data-answer="10">10</button>
+            <button type="button" class="btn" data-answer="4">4</button>
+            <button type="button" class="btn" data-answer="1234">1 2 3 4</button>
+          </div>
+          <p class="quiz__feedback" data-feedback aria-live="polite">Оберіть відповідь.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <h2>Розділи сайту</h2>
+      <ul class="cards">
+        <li><a href="about.html"><h3>Про компанію</h3><p>Хто ми, для кого працюємо і чого не обіцяємо.</p></a></li>
+        <li><a href="plan.html"><h3>Бізнес-план</h3><p>Розрахунок доходів, витрат і строку окупності студії.</p></a></li>
+        <li><a href="services.html"><h3>Послуги</h3><p>Курси, гурток олімпіадних задач, літня школа.</p></a></li>
+        <li><a href="products.html"><h3>Продукція і прайс-лист</h3><p>Ціни і калькулятор вартості навчання.</p></a></li>
+        <li><a href="presentation.html"><h3>Презентація</h3><p>Сім слайдів про студію для батьків і партнерів.</p></a></li>
+        <li><a href="contacts.html"><h3>Контакти</h3><p>Адреса, карта і форма запису на пробне заняття.</p></a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__row">
+      <p><strong>Навчальний проєкт.</strong> Студія «Перший комміт» вигадана, адреси, телефони і ціни наведено для прикладу.
+         Лабораторна робота «Створення та захист власного сайту», ПНПУ імені В. Г. Короленка, 2026.</p>
+      <p><a href="authors.html">Про автора</a> · <a href="contacts.html">Контакти</a> · <a href="lab5/">Лабораторна 5: сторінки доступу до даних</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

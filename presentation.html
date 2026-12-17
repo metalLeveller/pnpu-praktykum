@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Презентація | Студія програмування «Перший комміт»</title>
+  <meta name="description" content="Презентація студії програмування «Перший комміт» із семи слайдів.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+  <a class="skip" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap site-header__row">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="" width="44" height="44">
+        <span class="brand__text"><span class="brand__name">Перший комміт</span><span class="brand__tag">студія програмування для школярів</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Розділи сайту">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про компанію</a></li>
+          <li><a href="plan.html">Бізнес-план</a></li>
+          <li><a href="services.html">Послуги</a></li>
+          <li><a href="products.html">Продукція</a></li>
+          <li><a href="presentation.html" aria-current="page">Презентація</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="authors.html">Автори</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Увімкнути темну тему">☾ Темна</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="wrap section section--first">
+      <p class="kicker">Презентація</p>
+      <h1>Презентація студії</h1>
+      <p class="lead">Сім слайдів для батьків і партнерів. Гортати можна кнопками, стрілками клавіатури або увімкнути автоматичний показ.</p>
+      <div class="deck" data-deck tabindex="0" aria-roledescription="презентація" aria-label="Презентація студії">
+        <ul class="deck__slides">
+          <li class="slide" data-slide><p class="slide__num">1 / 7</p><h2>Перший комміт</h2><p>Студія програмування для учнів 7-9 класів. Кременчук і онлайн.</p></li>
+          <li class="slide" data-slide><p class="slide__num">2 / 7</p><h2>Проблема</h2><p>На уроці інформатики 30 учнів і один учитель. Хто застряг, той чекає або списує готовий розв'язок.</p></li>
+          <li class="slide" data-slide><p class="slide__num">3 / 7</p><h2>Наше рішення</h2><p>Малі групи до восьми учнів і тренажер, який дає підказку замість відповіді.</p></li>
+          <li class="slide" data-slide><p class="slide__num">4 / 7</p><h2>Три рівні підказок</h2><p>1. Навідне питання. 2. Напрям розв'язання. 3. Схожий приклад. Готового коду тренажер не показує.</p></li>
+          <li class="slide" data-slide><p class="slide__num">5 / 7</p><h2>Що отримує учень</h2><p>Три власні проєкти за рік, звичку шукати помилку самостійно і портфоліо для профільного класу.</p></li>
+          <li class="slide" data-slide><p class="slide__num">6 / 7</p><h2>Економіка</h2><p>4 групи × 8 учнів × 1 600 грн на місяць. Стартові вкладення окупаються на 14-й місяць.</p></li>
+          <li class="slide" data-slide><p class="slide__num">7 / 7</p><h2>Запрошуємо</h2><p>Перше заняття безкоштовне. Запис на сторінці «Контакти».</p></li>
+        </ul>
+        <div class="deck__controls">
+          <button type="button" class="btn" data-prev>← Назад</button>
+          <span class="deck__dots" data-dots></span>
+          <button type="button" class="btn" data-next>Далі →</button>
+          <button type="button" class="btn" data-auto aria-pressed="false">Автопоказ</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__row">
+      <p><strong>Навчальний проєкт.</strong> Студія «Перший комміт» вигадана, адреси, телефони і ціни наведено для прикладу.
+         Лабораторна робота «Створення та захист власного сайту», ПНПУ імені В. Г. Короленка, 2026.</p>
+      <p><a href="authors.html">Про автора</a> · <a href="contacts.html">Контакти</a> · <a href="lab5/">Лабораторна 5: сторінки доступу до даних</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

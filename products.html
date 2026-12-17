@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Продукція | Студія програмування «Перший комміт»</title>
+  <meta name="description" content="Прайс-лист студії програмування і калькулятор вартості навчання.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+  <a class="skip" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap site-header__row">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="" width="44" height="44">
+        <span class="brand__text"><span class="brand__name">Перший комміт</span><span class="brand__tag">студія програмування для школярів</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Розділи сайту">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про компанію</a></li>
+          <li><a href="plan.html">Бізнес-план</a></li>
+          <li><a href="services.html">Послуги</a></li>
+          <li><a href="products.html" aria-current="page">Продукція</a></li>
+          <li><a href="presentation.html">Презентація</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="authors.html">Автори</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Увімкнути темну тему">☾ Темна</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="wrap section section--first">
+      <p class="kicker">Продукція</p>
+      <h1>Прайс-лист</h1>
+      <p class="lead">Ціни наведено за один місяць навчання (для літньої школи і практикуму за весь курс).
+         Прайс-лист можна <a href="price-list.csv" download>завантажити файлом CSV</a> і відкрити в табличному процесорі.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Код</th><th>Назва</th><th>Для кого</th><th>Тривалість</th><th>Формат</th><th class="num">Ціна</th></tr></thead>
+        <tbody>
+            <tr><td><code>PY-START</code></td><td>Python: старт</td><td>7 клас</td><td>9 місяців</td><td>група до 8 учнів, 2 заняття на тиждень</td><td class="num">1 600 грн</td></tr>
+            <tr><td><code>PY-PROJ</code></td><td>Python: проєкти</td><td>8-9 клас</td><td>9 місяців</td><td>група до 8 учнів, 2 заняття на тиждень</td><td class="num">1 800 грн</td></tr>
+            <tr><td><code>OLYMP</code></td><td>Олімпіадні задачі</td><td>8-9 клас</td><td>6 місяців</td><td>група до 6 учнів, 1 заняття на тиждень</td><td class="num">1 200 грн</td></tr>
+            <tr><td><code>SUMMER</code></td><td>Літня школа «Моя перша гра»</td><td>6-8 клас</td><td>2 тижні</td><td>щодня по 3 години</td><td class="num">3 200 грн</td></tr>
+            <tr><td><code>TUTOR</code></td><td>Тренажер з підказками (онлайн)</td><td>7-9 клас</td><td>підписка</td><td>самостійна робота вдома</td><td class="num">250 грн</td></tr>
+            <tr><td><code>TEACH</code></td><td>Практикум для вчителів інформатики</td><td>учителі</td><td>8 занять</td><td>онлайн, 1 заняття на тиждень</td><td class="num">900 грн</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>Калькулятор вартості</h2>
+      <form class="calc" data-calc>
+        <div class="field">
+          <label for="calc-course">Курс</label>
+          <select id="calc-course" name="course">
+              <option value="1600" data-code="PY-START">Python: старт</option>
+              <option value="1800" data-code="PY-PROJ">Python: проєкти</option>
+              <option value="1200" data-code="OLYMP">Олімпіадні задачі</option>
+              <option value="3200" data-code="SUMMER">Літня школа «Моя перша гра»</option>
+              <option value="250" data-code="TUTOR">Тренажер з підказками (онлайн)</option>
+              <option value="900" data-code="TEACH">Практикум для вчителів інформатики</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="calc-months">Кількість місяців</label>
+          <input id="calc-months" name="months" type="number" min="1" max="12" value="9">
+        </div>
+        <div class="field field--check">
+          <label><input type="checkbox" name="sibling"> Навчається брат або сестра (знижка 10 %)</label>
+        </div>
+        <p class="calc__result" data-result aria-live="polite"></p>
+      </form>
+      <p class="note">Знижка для другої дитини з родини становить 10 %. За оплати всього курсу одразу дев'ятий місяць безкоштовний.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__row">
+      <p><strong>Навчальний проєкт.</strong> Студія «Перший комміт» вигадана, адреси, телефони і ціни наведено для прикладу.
+         Лабораторна робота «Створення та захист власного сайту», ПНПУ імені В. Г. Короленка, 2026.</p>
+      <p><a href="authors.html">Про автора</a> · <a href="contacts.html">Контакти</a> · <a href="lab5/">Лабораторна 5: сторінки доступу до даних</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

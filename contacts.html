@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти | Студія програмування «Перший комміт»</title>
+  <meta name="description" content="Контакти студії програмування: адреса, карта, запис на пробне заняття.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+  <a class="skip" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap site-header__row">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="" width="44" height="44">
+        <span class="brand__text"><span class="brand__name">Перший комміт</span><span class="brand__tag">студія програмування для школярів</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+      <nav id="site-nav" class="site-nav" aria-label="Розділи сайту">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про компанію</a></li>
+          <li><a href="plan.html">Бізнес-план</a></li>
+          <li><a href="services.html">Послуги</a></li>
+          <li><a href="products.html">Продукція</a></li>
+          <li><a href="presentation.html">Презентація</a></li>
+          <li><a href="contacts.html" aria-current="page">Контакти</a></li>
+          <li><a href="authors.html">Автори</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Увімкнути темну тему">☾ Темна</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="wrap section section--first">
+      <p class="kicker">Контакти</p>
+      <h1>Як нас знайти</h1>
+      <div class="two">
+        <div>
+          <dl class="contacts">
+            <dt>Адреса</dt><dd>м. Кременчук, центр міста (точну адресу для навчального сайту не вказано)</dd>
+            <dt>Телефон</dt><dd><a href="tel:+380000000000">(000) 000-00-00</a> (вигаданий номер)</dd>
+            <dt>Електронна пошта</dt><dd><a href="mailto:hello@pershyi-commit.example">hello@pershyi-commit.example</a></dd>
+            <dt>Години роботи</dt><dd>понеділок-п'ятниця 15:00-20:00, субота 10:00-15:00</dd>
+          </dl>
+          <h2>Запис на пробне заняття</h2>
+          <form class="form" data-signup novalidate>
+            <div class="field"><label for="s-name">Ім'я одного з батьків</label><input id="s-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="s-class">Клас учня</label>
+              <select id="s-class" name="grade"><option>6</option><option selected>7</option><option>8</option><option>9</option></select></div>
+            <div class="field"><label for="s-mail">Електронна пошта</label><input id="s-mail" name="email" type="email" required autocomplete="email" placeholder="name@example.com"></div>
+            <button class="btn btn--primary" type="submit">Надіслати заявку</button>
+            <p class="form__status" data-status aria-live="polite"></p>
+          </form>
+        </div>
+        <div>
+          <h2>Карта</h2>
+          <iframe class="map" title="Карта: центр Кременчука" loading="lazy"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=33.395%2C49.055%2C33.445%2C49.080&amp;layer=mapnik&amp;marker=49.0680%2C33.4204"></iframe>
+          <p class="note"><a href="https://www.openstreetmap.org/?mlat=49.0680&amp;mlon=33.4204#map=15/49.0680/33.4204">Відкрити велику карту</a>. Карта © учасники OpenStreetMap.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__row">
+      <p><strong>Навчальний проєкт.</strong> Студія «Перший комміт» вигадана, адреси, телефони і ціни наведено для прикладу.
+         Лабораторна робота «Створення та захист власного сайту», ПНПУ імені В. Г. Короленка, 2026.</p>
+      <p><a href="authors.html">Про автора</a> · <a href="contacts.html">Контакти</a> · <a href="lab5/">Лабораторна 5: сторінки доступу до даних</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
